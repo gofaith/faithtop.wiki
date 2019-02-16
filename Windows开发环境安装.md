@@ -1,5 +1,14 @@
 # Windows安装
 
+## 目录
+
+- [手动安装msys2](#%E6%89%8B%E5%8A%A8%E5%AE%89%E8%A3%85msys2)
+- [直接下载打包好的msys2](https://pan.baidu.com/s/1w4YRt00K1Vs9tuMcED8Yuw)
+
+---
+
+# 手动安装msys2
+
 - ## 下载并安装[msys2](https://mirrors.tuna.tsinghua.edu.cn/msys2/distrib/i686/msys2-i686-20181211.exe)
 
 - ## msys2的配置
