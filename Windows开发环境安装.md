@@ -28,9 +28,11 @@
 编辑 `C:/msys2/etc/profile`,在末尾添加（将里面的asd替换成你的电脑用户名):
 
 ```shell
+
 export GOROOT=/usr/local/go
 export GOPATH=/home/asd/go
 export PATH=$PATH:$GOROOT/bin:$GOPATH/bin
+export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/mingw32/lib/pkgconfig
 ```
 
 - ## 安装gtk2
