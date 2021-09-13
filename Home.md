@@ -1,7 +1,36 @@
-# 开发环境搭建
+# 目录
 
-- [Windows](https://github.com/gofaith/faithtop/wiki/Windows%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
+- 组件列表
+  - 核心
+    - Window
+    - Widget
+    
+  - 基础组件
+    - Button
+    - Label
+    - Edit
+    - CheckBox
+    - RadioButton
+    - ComboBox
+    - CheckBox
+    - TextArea
+    - TextBrowser
+    - GroupBox
+    - Image
+    - Progress
 
-# 打包发布
+  - 布局
+    - VBoxLayout
+    - HBoxLayout
+    - FormLayout
+    - Spacer
 
-- [Windows](https://github.com/gofaith/faithtop/wiki/Windows%E6%89%93%E5%8C%85%E5%8F%91%E5%B8%83)
+  - 容器
+    - Frame
+    - TabWidget
+    - Scroll
+
+  - 其他
+    - MenuBar
+    - FileDialog
+    - MessageBox
